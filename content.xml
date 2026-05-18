@@ -1,0 +1,1339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260518172740B434FR</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026051817274012MMWI</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>“On se présente en français” </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Proyecto digital colaborativo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>ALBA GALERA MOLINA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje dirigida al alumnado de 5º de Educación Primaria para el área de Francés, basada en metodologías activas y en el uso responsable de herramientas digitales como Padlet y Classroom.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779115817413</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpbapsdy-mla30xekv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbapsdy-mla30xekv</odePageId>
+      <odeBlockId>block-1779114680931-oj5fuav5q</odeBlockId>
+      <blockName>¿De qué trata este proyecto?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbapsdy-mla30xekv</odePageId>
+          <odeBlockId>block-1779114680931-oj5fuav5q</odeBlockId>
+          <odeIdeviceId>idevice-1779114680929-8akt3gqdg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto está diseñado para el alumnado de 5º de Educación Primaria en el área de Francés. A lo largo de las diferentes actividades, el alumnado aprenderá a realizar una presentación personal sencilla en francés, trabajando vocabulario básico como el nombre, la edad, los gustos y la descripción personal.</p>
+<p>El producto final será la creación de un espacio colaborativo en Padlet donde el alumnado compartirá su presentación personal de forma creativa.</p>
+<p>Este proyecto integra el aprendizaje de la lengua extranjera con el desarrollo de la competencia digital, fomentando el uso responsable y seguro de las herramientas digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779114680929-8akt3gqdg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto está diseñado para el alumnado de 5º de Educación Primaria en el área de Francés. A lo largo de las diferentes actividades, el alumnado aprenderá a realizar una presentación personal sencilla en francés, trabajando vocabulario básico como el nombre, la edad, los gustos y la descripción personal.</p>\n<p>El producto final será la creación de un espacio colaborativo en Padlet donde el alumnado compartirá su presentación personal de forma creativa.</p>\n<p>Este proyecto integra el aprendizaje de la lengua extranjera con el desarrollo de la competencia digital, fomentando el uso responsable y seguro de las herramientas digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpbapsdy-mla30xekv</odePageId>
+      <odeBlockId>block-1778010664467-9pan31m74</odeBlockId>
+      <blockName>2.1. Comenzamos nuestro proyecto</blockName>
+      <iconName>start</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbapsdy-mla30xekv</odePageId>
+          <odeBlockId>block-1778010664467-9pan31m74</odeBlockId>
+          <odeIdeviceId>idevice-1778010664464-c504q8wfj</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1pC98uNdnuBsosG4_zCvPfIDJk8cGvlg8UDC5EW9mcu8/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779114749221-rdtps2pgv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y ciudadanía digital</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y ciudadanía digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779114749221-rdtps2pgv</odePageId>
+      <odeBlockId>block-1779114768907-z1pfrwhid</odeBlockId>
+      <blockName>Uso seguro y responsable de la tecnología</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114749221-rdtps2pgv</odePageId>
+          <odeBlockId>block-1779114768907-z1pfrwhid</odeBlockId>
+          <odeIdeviceId>idevice-1779114768905-kncsblxi3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto trabajaremos el uso responsable de las tecnologías digitales. El alumnado aprenderá a proteger su identidad digital y a respetar la de sus compañeros.</p>
+<p>Antes de comenzar, se trabajará una infografía elaborada por la docente sobre el buen uso de las herramientas digitales, donde se recogen normas básicas como:</p>
+<ul>
+<li>No compartir datos personales sin permiso</li>
+<li>Respetar las publicaciones de los demás</li>
+<li>Usar un lenguaje adecuado en entornos digitales</li>
+<li>Cuidar la privacidad en internet.</li>
+</ul>
+<p>Además, se fomentará un uso seguro de plataformas como Google Classroom y Padlet, siempre bajo supervisión docente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779114768905-kncsblxi3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto trabajaremos el uso responsable de las tecnologías digitales. El alumnado aprenderá a proteger su identidad digital y a respetar la de sus compañeros.</p>\n<p>Antes de comenzar, se trabajará una infografía elaborada por la docente sobre el buen uso de las herramientas digitales, donde se recogen normas básicas como:</p>\n<ul>\n<li>No compartir datos personales sin permiso</li>\n<li>Respetar las publicaciones de los demás</li>\n<li>Usar un lenguaje adecuado en entornos digitales</li>\n<li>Cuidar la privacidad en internet.</li>\n</ul>\n<p>Además, se fomentará un uso seguro de plataformas como Google Classroom y Padlet, siempre bajo supervisión docente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779114749221-rdtps2pgv</odePageId>
+      <odeBlockId>block-1778011106346-l3wn0rgk5</odeBlockId>
+      <blockName>2.3. Licencias y seguridad</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114749221-rdtps2pgv</odePageId>
+          <odeBlockId>block-1778011106346-l3wn0rgk5</odeBlockId>
+          <odeIdeviceId>idevice-1778011106344-hnyyj3fco</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778011106344-hnyyj3fco" title="" href="{{context_path}}/content/resources/Infografía ALBA GALERA MOLINA.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Infografía ALBA GALERA MOLINA.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778011106344-hnyyj3fco","img_1":{"img":"{{context_path}}/content/resources/Infografía ALBA GALERA MOLINA.jpg","thumbnail":"{{context_path}}/content/resources/Infografía ALBA GALERA MOLINA.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779114842412-yqou29lhe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final del alumnado</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final del alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779114842412-yqou29lhe</odePageId>
+      <odeBlockId>block-1779114845009-e6mewr309</odeBlockId>
+      <blockName>¿Qué vamos a crear?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114842412-yqou29lhe</odePageId>
+          <odeBlockId>block-1779114845009-e6mewr309</odeBlockId>
+          <odeIdeviceId>idevice-1779114845007-o5ont5jyw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final consistirá en una presentación personal en francés, que el alumnado elaborará de forma individual y compartirá en Padlet.</p>
+<p>Deberán incluir:</p>
+<ul>
+<li>Nombre</li>
+<li>Edad</li>
+<li>Gustos e intereses</li>
+<li>Imagen o elemento visual</li>
+<li>Texto breve en francés</li>
+</ul>
+<p>El objetivo es que el alumnado sea capaz de comunicarse de forma básica en francés y presentar información personal de manera clara y visual.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779114845007-o5ont5jyw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final consistirá en una presentación personal en francés, que el alumnado elaborará de forma individual y compartirá en Padlet.</p>\n<p>Deberán incluir:</p>\n<ul>\n<li>Nombre</li>\n<li>Edad</li>\n<li>Gustos e intereses</li>\n<li>Imagen o elemento visual</li>\n<li>Texto breve en francés</li>\n</ul>\n<p>El objetivo es que el alumnado sea capaz de comunicarse de forma básica en francés y presentar información personal de manera clara y visual.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779114842412-yqou29lhe</odePageId>
+      <odeBlockId>block-1778010996920-7qu4u6szh</odeBlockId>
+      <blockName>4.1. Elegimos la herramienta para el producto final</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114842412-yqou29lhe</odePageId>
+          <odeBlockId>block-1778010996920-7qu4u6szh</odeBlockId>
+          <odeIdeviceId>idevice-1778010996916-03is5si71</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para el desarrollo del producto final de mi situación de aprendizaje en el área de francés, he decidido utilizar la herramienta Padlet.</p>
+<p>El objetivo principal es que el alumnado cree un muro digital colaborativo en el que, organizados por grupos, publiquen una presentación en francés incluyendo información personal (nombre, edad, gustos…), el nombre del grupo, los contenidos trabajados y una pequeña autoevaluación.</p>
+<p>He elegido esta herramienta por varias razones:</p>
+<p>Por un lado, considero que es una herramienta muy visual e intuitiva, algo fundamental teniendo en cuenta que está dirigida a alumnado de 5º de Primaria. Aunque al principio necesitan algo de guía, suelen adaptarse rápido y les resulta motivadora.</p>
+<p>Además, permite trabajar de forma clara la expresión escrita en lengua extranjera dentro de un contexto significativo, ya que no se trata solo de hacer una actividad, sino de crear un producto final que pueden ver y compartir con sus compañeros.</p>
+<p>También destaco su versatilidad, ya que permite integrar texto, imágenes o incluso audio, lo que facilita adaptarse a diferentes ritmos y estilos de aprendizaje dentro del aula.</p>
+<p>En cuanto al contexto, en mi centro disponemos de dispositivos y conexión suficiente para utilizar este tipo de herramientas, y el alumnado ya tiene cierta experiencia con plataformas digitales como Google Classroom, lo que facilita la integración de nuevas herramientas como Padlet.</p>
+<p>Por último, considero que es una buena opción para trabajar también la competencia digital, especialmente en aspectos como el uso responsable de entornos colaborativos y la participación adecuada en espacios compartidos como los que ofrece esta herramienta. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778010996916-03is5si71","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para el desarrollo del producto final de mi situación de aprendizaje en el área de francés, he decidido utilizar la herramienta Padlet.</p>\n<p>El objetivo principal es que el alumnado cree un muro digital colaborativo en el que, organizados por grupos, publiquen una presentación en francés incluyendo información personal (nombre, edad, gustos…), el nombre del grupo, los contenidos trabajados y una pequeña autoevaluación.</p>\n<p>He elegido esta herramienta por varias razones:</p>\n<p>Por un lado, considero que es una herramienta muy visual e intuitiva, algo fundamental teniendo en cuenta que está dirigida a alumnado de 5º de Primaria. Aunque al principio necesitan algo de guía, suelen adaptarse rápido y les resulta motivadora.</p>\n<p>Además, permite trabajar de forma clara la expresión escrita en lengua extranjera dentro de un contexto significativo, ya que no se trata solo de hacer una actividad, sino de crear un producto final que pueden ver y compartir con sus compañeros.</p>\n<p>También destaco su versatilidad, ya que permite integrar texto, imágenes o incluso audio, lo que facilita adaptarse a diferentes ritmos y estilos de aprendizaje dentro del aula.</p>\n<p>En cuanto al contexto, en mi centro disponemos de dispositivos y conexión suficiente para utilizar este tipo de herramientas, y el alumnado ya tiene cierta experiencia con plataformas digitales como Google Classroom, lo que facilita la integración de nuevas herramientas como Padlet.</p>\n<p>Por último, considero que es una buena opción para trabajar también la competencia digital, especialmente en aspectos como el uso responsable de entornos colaborativos y la participación adecuada en espacios compartidos como los que ofrece esta herramienta. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779114893735-ikgn3osi4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779114893735-ikgn3osi4</odePageId>
+      <odeBlockId>block-1779114895986-ynmdka5x4</odeBlockId>
+      <blockName>Recursos para aprender</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114893735-ikgn3osi4</odePageId>
+          <odeBlockId>block-1779114895986-ynmdka5x4</odeBlockId>
+          <odeIdeviceId>idevice-1779114895984-4inlrf45a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se han recopilado diferentes recursos digitales para facilitar el aprendizaje del alumnado:</p>
+<p><strong>Recursos del docente</strong></p>
+<ul>
+<li>Vídeos explicativos</li>
+<li>Guías didácticas</li>
+<li>Ejemplos de producciones</li>
+</ul>
+<p><strong>Recursos del alumnado</strong></p>
+<ul>
+<li>Vocabulario básico en francés</li>
+<li>Juegos interactivos</li>
+<li>Ejemplos de presentaciones</li>
+</ul>
+<p>Todos los recursos están organizados para facilitar el acceso y el aprendizaje progresivo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779114895984-4inlrf45a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se han recopilado diferentes recursos digitales para facilitar el aprendizaje del alumnado:</p>\n<p><strong>Recursos del docente</strong></p>\n<ul>\n<li>Vídeos explicativos</li>\n<li>Guías didácticas</li>\n<li>Ejemplos de producciones</li>\n</ul>\n<p><strong>Recursos del alumnado</strong></p>\n<ul>\n<li>Vocabulario básico en francés</li>\n<li>Juegos interactivos</li>\n<li>Ejemplos de presentaciones</li>\n</ul>\n<p>Todos los recursos están organizados para facilitar el acceso y el aprendizaje progresivo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779114893735-ikgn3osi4</odePageId>
+      <odeBlockId>block-1778011338208-091gcrvjc</odeBlockId>
+      <blockName>5.1. Curación de contenido</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114893735-ikgn3osi4</odePageId>
+          <odeBlockId>block-1778011338208-091gcrvjc</odeBlockId>
+          <odeIdeviceId>idevice-1778011338205-j7c7vd4ra</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/agalmol/lista-de-enlaces-proyecto-73somybltjggedwm" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779114893735-ikgn3osi4</odePageId>
+      <odeBlockId>block-1778011383475-iphitfrje</odeBlockId>
+      <blockName>5.1. Curación de contenido</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114893735-ikgn3osi4</odePageId>
+          <odeBlockId>block-1778011383475-iphitfrje</odeBlockId>
+          <odeIdeviceId>idevice-1778011383474-bcqmc5l83</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://www.symbaloo.com/mix/herramientas-digitales-ep" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779114967190-m8td9c1ba</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal del proyecto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779114967190-m8td9c1ba</odePageId>
+      <odeBlockId>block-1779114975672-lf10gpuvt</odeBlockId>
+      <blockName>¿Cómo trabajaremos?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114967190-m8td9c1ba</odePageId>
+          <odeBlockId>block-1779114975672-lf10gpuvt</odeBlockId>
+          <odeIdeviceId>idevice-1779114975669-sblox5fl7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto se desarrolla en varias sesiones:</p>
+<ul>
+<li>Introducción al francés básico</li>
+<li>Aprendizaje de vocabulario</li>
+<li>Práctica interactiva</li>
+<li>Creación del borrador</li>
+<li>Elaboración del producto final en Padlet</li>
+<li>Revisión y mejora</li>
+<li>Autoevaluación</li>
+</ul>
+<p>El trabajo se combina entre actividades individuales y cooperativas, favoreciendo distintos ritmos de aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779114975669-sblox5fl7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto se desarrolla en varias sesiones:</p>\n<ul>\n<li>Introducción al francés básico</li>\n<li>Aprendizaje de vocabulario</li>\n<li>Práctica interactiva</li>\n<li>Creación del borrador</li>\n<li>Elaboración del producto final en Padlet</li>\n<li>Revisión y mejora</li>\n<li>Autoevaluación</li>\n</ul>\n<p>El trabajo se combina entre actividades individuales y cooperativas, favoreciendo distintos ritmos de aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779114967190-m8td9c1ba</odePageId>
+      <odeBlockId>block-1778011586924-qcrhdsjw1</odeBlockId>
+      <blockName>7.1. Línea temporal para la organización</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779114967190-m8td9c1ba</odePageId>
+          <odeBlockId>block-1778011586924-qcrhdsjw1</odeBlockId>
+          <odeIdeviceId>idevice-1778011586921-37wmauxfc</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778011586921-37wmauxfc" title="" href="{{context_path}}/content/resources/Línea tiempo proyecto.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Línea tiempo proyecto.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778011586921-37wmauxfc","img_0":{"img":"{{context_path}}/content/resources/Línea tiempo proyecto.jpg","thumbnail":"{{context_path}}/content/resources/Línea tiempo proyecto.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115025067-fd3kd9th2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115025067-fd3kd9th2</odePageId>
+      <odeBlockId>block-1779115036990-s8vlq9rpn</odeBlockId>
+      <blockName>¿Qué vamos a evaluar?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115025067-fd3kd9th2</odePageId>
+          <odeBlockId>block-1779115036990-s8vlq9rpn</odeBlockId>
+          <odeIdeviceId>idevice-1779115036987-z7m84tspn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se tendrán en cuenta los siguientes criterios del currículo de Francés en 5º de Primaria:</p>
+<p>1.1.1 Comprensión de palabras y expresiones básicas<br />1.2.1 Producción de mensajes sencillos<br />1.3.1 Participación en interacciones orales guiadas<br />1.5.2 Estrategias de aprendizaje<br />1.6.1 Conciencia intercultural<br />La evaluación será continua y competencial.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779115036987-z7m84tspn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se tendrán en cuenta los siguientes criterios del currículo de Francés en 5º de Primaria:</p>\n<p>1.1.1 Comprensión de palabras y expresiones básicas<br />1.2.1 Producción de mensajes sencillos<br />1.3.1 Participación en interacciones orales guiadas<br />1.5.2 Estrategias de aprendizaje<br />1.6.1 Conciencia intercultural<br />La evaluación será continua y competencial.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779115025067-fd3kd9th2</odePageId>
+      <odeBlockId>block-1778011691716-sm0an1y38</odeBlockId>
+      <blockName>6.1. Asociamos tareas a Criterios de evaluación</blockName>
+      <iconName>calculate</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115025067-fd3kd9th2</odePageId>
+          <odeBlockId>block-1778011691716-sm0an1y38</odeBlockId>
+          <odeIdeviceId>idevice-1778011691715-qy2aq6tcq</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/10uVcaDIB6QeJXJzoEHI7sZjMkPXIvYbRR9UVZz6wtCE/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115071395-4mye35f5v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115071395-4mye35f5v</odePageId>
+      <odeBlockId>block-1779115076531-srg0mcghb</odeBlockId>
+      <blockName>¿Cómo evaluamos?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115071395-4mye35f5v</odePageId>
+          <odeBlockId>block-1779115076531-srg0mcghb</odeBlockId>
+          <odeIdeviceId>idevice-1779115076528-b400l930w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se utilizarán dos instrumentos principales:</p>
+<p><strong>✔️ Rúbrica de evaluación</strong><br />Permite valorar:</p>
+<ul>
+<li>Uso del francés</li>
+<li>Organización del contenido</li>
+<li>Participación</li>
+<li>Uso de herramientas digitales</li>
+</ul>
+<p><strong>✔️ Diana de autoevaluación o coevaluación</strong><br />Permite al alumnado reflexionar sobre:</p>
+<ul>
+<li>Su aprendizaje</li>
+<li>Su participación</li>
+<li>Su uso del idioma</li>
+<li>Su trabajo en grupo</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779115076528-b400l930w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se utilizarán dos instrumentos principales:</p>\n<p><strong>✔️ Rúbrica de evaluación</strong><br />Permite valorar:</p>\n<ul>\n<li>Uso del francés</li>\n<li>Organización del contenido</li>\n<li>Participación</li>\n<li>Uso de herramientas digitales</li>\n</ul>\n<p><strong>✔️ Diana de autoevaluación o coevaluación</strong><br />Permite al alumnado reflexionar sobre:</p>\n<ul>\n<li>Su aprendizaje</li>\n<li>Su participación</li>\n<li>Su uso del idioma</li>\n<li>Su trabajo en grupo</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779115071395-4mye35f5v</odePageId>
+      <odeBlockId>block-1778011768486-4oa9dcq9v</odeBlockId>
+      <blockName>8.1 Elegimos y creamos los instrumentos de evaluación</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115071395-4mye35f5v</odePageId>
+          <odeBlockId>block-1778011768486-4oa9dcq9v</odeBlockId>
+          <odeIdeviceId>idevice-1778011768484-rx9vq8ioi</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1dgJeIw6wOnZg8pNSYp4DYWA6e1TN8-9bCVg7yHoAaOA/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbapsea-j3zsm8h3j</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbapsea-j3zsm8h3j</odePageId>
+      <odeBlockId>block-1779115145166-uylklfp5k</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbapsea-j3zsm8h3j</odePageId>
+          <odeBlockId>block-1779115145166-uylklfp5k</odeBlockId>
+          <odeIdeviceId>idevice-1779115145164-f9fx5ejxg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto está diseñado para facilitar su implementación en el aula, ofreciendo una estructura clara y flexible.</p>
+<p>Incluye:</p>
+<ul>
+<li>Secuenciación de actividades</li>
+<li>Relación con criterios de evaluación</li>
+<li>Uso de herramientas digitales</li>
+<li>Atención a la diversidad mediante apoyos visuales y trabajo guiado</li>
+<li>Se basa en metodologías activas y en el enfoque comunicativo del aprendizaje de lenguas.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779115145164-f9fx5ejxg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto está diseñado para facilitar su implementación en el aula, ofreciendo una estructura clara y flexible.</p>\n<p>Incluye:</p>\n<ul>\n<li>Secuenciación de actividades</li>\n<li>Relación con criterios de evaluación</li>\n<li>Uso de herramientas digitales</li>\n<li>Atención a la diversidad mediante apoyos visuales y trabajo guiado</li>\n<li>Se basa en metodologías activas y en el enfoque comunicativo del aprendizaje de lenguas.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpbapsea-j3zsm8h3j</odePageId>
+      <odeBlockId>block-1778012007994-r6zr42ikz</odeBlockId>
+      <blockName>6.1 Criterios de evaluación asociados a las tareas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbapsea-j3zsm8h3j</odePageId>
+          <odeBlockId>block-1778012007994-r6zr42ikz</odeBlockId>
+          <odeIdeviceId>idevice-1778012007991-hmxovmc2j</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/10uVcaDIB6QeJXJzoEHI7sZjMkPXIvYbRR9UVZz6wtCE/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpbapsea-j3zsm8h3j</odePageId>
+      <odeBlockId>block-1778012041745-wzaszgb26</odeBlockId>
+      <blockName>8.1 Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbapsea-j3zsm8h3j</odePageId>
+          <odeBlockId>block-1778012041745-wzaszgb26</odeBlockId>
+          <odeIdeviceId>idevice-1778012041743-o9w68fmf4</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1dgJeIw6wOnZg8pNSYp4DYWA6e1TN8-9bCVg7yHoAaOA/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbapsec-auwa64h1y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbapsec-auwa64h1y</odePageId>
+      <odeBlockId>block-1779115200805-dbon30rcy</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbapsec-auwa64h1y</odePageId>
+          <odeBlockId>block-1779115200805-dbon30rcy</odeBlockId>
+          <odeIdeviceId>idevice-1779115200802-6bh7a89sw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong><br />Proyecto realizado por Alba Galera Molina, maestra de Educación Primaria con especialidad en Francés.</p>
+<p> <br /><strong>Descripción</strong><br />Este recurso educativo ha sido diseñado para el alumnado de 5º de Educación Primaria dentro del área de Francés, integrando metodologías activas y herramientas digitales para el desarrollo de la competencia comunicativa y digital.</p>
+<p> <strong>Herramientas utilizadas</strong></p>
+<ul>
+<li>eXeLearning</li>
+<li>Padlet</li>
+<li>Google Classroom</li>
+<li>Canva</li>
+</ul>
+<p> <br /><strong>Licencia de uso</strong><br />Este recurso se comparte bajo licencia:</p>
+<p>Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0</p>
+<p> <br /><strong>Recursos multimedia</strong><br />Las imágenes, iconos y recursos utilizados tienen finalidad educativa y respetan los derechos de autor correspondientes.</p>
+<p> <br /><strong>Descarga del archivo editable</strong><br /></p>
+<p><strong title="Enlace al archivo .elpx" download="exe-package:elp-name"><a href="exe-package:elp" title="Enlace al archivo .elpx" target="_blank" rel="noopener">Enlace al archivo .elpx</a></strong></p>
+<p><strong title=""><a href="https://drive.google.com/drive/folders/1OfIvjXRqiEZfmE5Rq0LOcy1lLIqhda9U?usp=sharing">Enlace a publicación en Google Drive</a></strong></p>
+<p><strong></strong><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779115200802-6bh7a89sw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong><br />Proyecto realizado por Alba Galera Molina, maestra de Educación Primaria con especialidad en Francés.</p>\n<p> <br /><strong>Descripción</strong><br />Este recurso educativo ha sido diseñado para el alumnado de 5º de Educación Primaria dentro del área de Francés, integrando metodologías activas y herramientas digitales para el desarrollo de la competencia comunicativa y digital.</p>\n<p> <strong>Herramientas utilizadas</strong></p>\n<ul>\n<li>eXeLearning</li>\n<li>Padlet</li>\n<li>Google Classroom</li>\n<li>Canva</li>\n</ul>\n<p> <br /><strong>Licencia de uso</strong><br />Este recurso se comparte bajo licencia:</p>\n<p>Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0</p>\n<p> <br /><strong>Recursos multimedia</strong><br />Las imágenes, iconos y recursos utilizados tienen finalidad educativa y respetan los derechos de autor correspondientes.</p>\n<p> <br /><strong>Descarga del archivo editable</strong><br /></p>\n<p><strong title=\"Enlace al archivo .elpx\" download=\"exe-package:elp-name\"><a href=\"exe-package:elp\" title=\"Enlace al archivo .elpx\" target=\"_blank\" rel=\"noopener\">Enlace al archivo .elpx</a></strong></p>\n<p><strong title=\"\"><a href=\"https://drive.google.com/drive/folders/1OfIvjXRqiEZfmE5Rq0LOcy1lLIqhda9U?usp=sharing\">Enlace a publicación en Google Drive</a></strong></p>\n<p><strong></strong><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
